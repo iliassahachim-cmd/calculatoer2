@@ -1,0 +1,284 @@
+
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   PAGE
+========================= */
+
+body {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            #40334f,
+            transparent 45%
+        ),
+        linear-gradient(
+            145deg,
+            #211d2b,
+            #121018
+        );
+}
+
+
+/* =========================
+   CALCULATOR
+========================= */
+
+.calculator {
+    width: 100%;
+    max-width: 340px;
+
+    padding: 25px 20px;
+
+    background: #25232e;
+
+    border-radius: 35px;
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+    box-shadow:
+        0 25px 60px rgba(0, 0, 0, 0.5),
+        inset 0 1px 2px rgba(255, 255, 255, 0.04);
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    color: #e8e6ef;
+
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.header p {
+    color: #85818f;
+
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+
+/* =========================
+   DISPLAY
+========================= */
+
+.display-container {
+    background: transparent;
+
+    min-height: 150px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+
+    padding: 10px 5px 25px;
+}
+
+
+/* Previous calculation */
+
+#previous-display {
+    color: #85818f;
+
+    font-size: 17px;
+
+    text-align: right;
+
+    min-height: 28px;
+
+    overflow-wrap: anywhere;
+}
+
+
+/* Main result */
+
+#display {
+    width: 100%;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    color: #f4f2fa;
+
+    font-size: 45px;
+    font-weight: 300;
+
+    text-align: right;
+}
+
+
+/* =========================
+   BUTTON GRID
+========================= */
+
+.buttons {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 12px;
+}
+
+
+/* =========================
+   ALL BUTTONS
+========================= */
+
+button {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(255, 255, 255, 0.04);
+
+    background: #302e3a;
+
+    color: #e8e6ef;
+
+    font-size: 21px;
+    font-weight: 400;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 4px 8px rgba(0, 0, 0, 0.15);
+
+    transition:
+        background 0.2s,
+        transform 0.15s;
+}
+
+
+/* Hover */
+
+button:hover {
+    background: #403d4b;
+}
+
+
+/* Press */
+
+button:active {
+    transform: scale(0.92);
+}
+
+
+/* =========================
+   FUNCTION BUTTONS
+========================= */
+
+.function {
+    background: #d7d4df;
+
+    color: #292633;
+
+    font-weight: 500;
+}
+
+.function:hover {
+    background: #ece9f3;
+}
+
+
+/* =========================
+   OPERATORS
+========================= */
+
+.operator {
+    background: #55268e;
+
+    color: #ffffff;
+
+    font-size: 23px;
+}
+
+.operator:hover {
+    background: #7138b5;
+}
+
+
+/* =========================
+   EQUAL BUTTON
+========================= */
+
+.equal {
+    background: #55268e;
+
+    color: white;
+
+    font-size: 25px;
+}
+
+.equal:hover {
+    background: #7138b5;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    text-align: center;
+
+    margin-top: 25px;
+}
+
+.footer p {
+    color: #777381;
+
+    font-size: 10px;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 400px) {
+
+    .calculator {
+        max-width: 310px;
+
+        padding: 22px 17px;
+    }
+
+    .buttons {
+        gap: 10px;
+    }
+
+    #display {
+        font-size: 38px;
+    }
+
+}
